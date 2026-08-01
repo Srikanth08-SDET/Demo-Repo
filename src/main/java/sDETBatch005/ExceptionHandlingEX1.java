@@ -17,7 +17,8 @@ public class ExceptionHandlingEX1 {
 			
 		}
 		
-		System.out.println("Without throws Exception successfully executed");
+		System.out.println("Without throws Exception successfully executed,.");
+		
 		
 		
 	}
