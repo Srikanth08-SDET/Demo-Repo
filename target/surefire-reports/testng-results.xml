@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="17" failed="3" skipped="3">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-07T19:42:29Z" name="NCSuite" finished-at="2025-12-07T19:42:39Z" duration-ms="9670">
+    <groups>
+      <group name="Regression">
+        <method signature="TestExample2.testMethod2()[pri:0, instance:testNGExamples.TestExample2@7526515b]" name="testMethod2" class="testNGExamples.TestExample2"/>
+        <method signature="TestExample3.ncLogin()[pri:0, instance:testNGExamples.TestExample3@53fe15ff]" name="ncLogin" class="testNGExamples.TestExample3"/>
+        <method signature="TestExample4.method2()[pri:0, instance:testNGExamples.TestExample4@6892b3b6]" name="method2" class="testNGExamples.TestExample4"/>
+        <method signature="TestExample4.method3()[pri:0, instance:testNGExamples.TestExample4@6892b3b6]" name="method3" class="testNGExamples.TestExample4"/>
+      </group> <!-- Regression -->
+      <group name="Smoke">
+        <method signature="TestExample1.method1()[pri:0, instance:testNGExamples.TestExample1@449a4f23]" name="method1" class="testNGExamples.TestExample1"/>
+        <method signature="TestExample2.testMethod1()[pri:0, instance:testNGExamples.TestExample2@7526515b]" name="testMethod1" class="testNGExamples.TestExample2"/>
+        <method signature="TestExample4.method1()[pri:0, instance:testNGExamples.TestExample4@6892b3b6]" name="method1" class="testNGExamples.TestExample4"/>
+      </group> <!-- Smoke -->
+    </groups>
+    <test started-at="2025-12-07T19:42:29Z" name="NCTest" finished-at="2025-12-07T19:42:39Z" duration-ms="9670">
+      <class name="testNGExamples.TestExample9">
+        <test-method signature="method1()[pri:0, instance:testNGExamples.TestExample9@2e8c1c9b]" started-at="2025-12-07T19:42:32Z" name="method1" finished-at="2025-12-07T19:42:32Z" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method1 -->
+      </class> <!-- testNGExamples.TestExample9 -->
+      <class name="testNGExamples.TestExample13">
+        <test-method signature="googleApp()[pri:0, instance:testNGExamples.TestExample13@11392934]" started-at="2025-12-07T19:42:29Z" name="googleApp" finished-at="2025-12-07T19:42:29Z" duration-ms="4" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.fail(Assert.java:103)
+at testNGExamples.TestExample13.googleApp(TestExample13.java:29)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- googleApp -->
+        <test-method signature="faceBook()[pri:0, instance:testNGExamples.TestExample13@11392934]" started-at="2025-12-07T19:42:29Z" name="faceBook" finished-at="2025-12-07T19:42:32Z" duration-ms="3009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- faceBook -->
+        <test-method signature="linkedIN()[pri:0, instance:testNGExamples.TestExample13@11392934]" started-at="2025-12-07T19:42:39Z" name="linkedIN" finished-at="2025-12-07T19:42:39Z" depends-on-methods="testNGExamples.TestExample13.googleApp" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method TestExample13.linkedIN()[pri:0, instance:testNGExamples.TestExample13@11392934] depends on not successfully finished methods]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method TestExample13.linkedIN()[pri:0, instance:testNGExamples.TestExample13@11392934] depends on not successfully finished methods
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:888)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- linkedIN -->
+      </class> <!-- testNGExamples.TestExample13 -->
+      <class name="testNGExamples.TestExample8">
+        <test-method signature="method1()[pri:0, instance:testNGExamples.TestExample8@76a4ebf2]" started-at="2025-12-07T19:42:32Z" name="method1" finished-at="2025-12-07T19:42:32Z" duration-ms="1" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Both are not same expected [false] but found [true]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Both are not same expected [false] but found [true]
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.failNotEquals(Assert.java:776)
+at org.testng.Assert.assertEqualsImpl(Assert.java:137)
+at org.testng.Assert.assertEquals(Assert.java:118)
+at org.testng.Assert.assertEquals(Assert.java:568)
+at testNGExamples.TestExample8.method1(TestExample8.java:21)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method1 -->
+      </class> <!-- testNGExamples.TestExample8 -->
+      <class name="testNGExamples.TestExample7">
+        <test-method signature="testMethod()[pri:0, instance:testNGExamples.TestExample7@2a265ea9]" started-at="2025-12-07T19:42:29Z" name="testMethod" finished-at="2025-12-07T19:42:29Z" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMethod -->
+      </class> <!-- testNGExamples.TestExample7 -->
+      <class name="testNGExamples.TestExample6">
+        <test-method signature="login()[pri:2, instance:testNGExamples.TestExample6@1ed4ae0f]" started-at="2025-12-07T19:42:39Z" name="login" finished-at="2025-12-07T19:42:39Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="dashBoard()[pri:3, instance:testNGExamples.TestExample6@1ed4ae0f]" started-at="2025-12-07T19:42:39Z" name="dashBoard" finished-at="2025-12-07T19:42:39Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dashBoard -->
+        <test-method signature="catalog()[pri:4, instance:testNGExamples.TestExample6@1ed4ae0f]" started-at="2025-12-07T19:42:39Z" name="catalog" finished-at="2025-12-07T19:42:39Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- catalog -->
+      </class> <!-- testNGExamples.TestExample6 -->
+      <class name="testNGExamples.TestExample1">
+        <test-method signature="method1()[pri:0, instance:testNGExamples.TestExample1@449a4f23]" started-at="2025-12-07T19:42:39Z" name="method1" finished-at="2025-12-07T19:42:39Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method1 -->
+      </class> <!-- testNGExamples.TestExample1 -->
+      <class name="testNGExamples.TestExample5">
+        <test-method signature="method1()[pri:0, instance:testNGExamples.TestExample5@6e6f2380]" started-at="2025-12-07T19:42:32Z" name="method1" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[null]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: null
+at org.testng.Assert.fail(Assert.java:96)
+at org.testng.Assert.fail(Assert.java:103)
+at testNGExamples.TestExample5.method1(TestExample5.java:10)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:124)
+at org.testng.internal.Invoker.invokeMethod(Invoker.java:583)
+at org.testng.internal.Invoker.invokeTestMethod(Invoker.java:719)
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:989)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method1 -->
+        <test-method signature="method2()[pri:0, instance:testNGExamples.TestExample5@6e6f2380]" started-at="2025-12-07T19:42:39Z" name="method2" finished-at="2025-12-07T19:42:39Z" depends-on-methods="testNGExamples.TestExample5.method1" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method TestExample5.method2()[pri:0, instance:testNGExamples.TestExample5@6e6f2380] depends on not successfully finished methods]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method TestExample5.method2()[pri:0, instance:testNGExamples.TestExample5@6e6f2380] depends on not successfully finished methods
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:888)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method2 -->
+        <test-method signature="method3()[pri:0, instance:testNGExamples.TestExample5@6e6f2380]" started-at="2025-12-07T19:42:39Z" name="method3" finished-at="2025-12-07T19:42:39Z" depends-on-methods="testNGExamples.TestExample5.method2" duration-ms="0" status="SKIP">
+          <exception class="java.lang.Throwable">
+            <message>
+              <![CDATA[Method TestExample5.method3()[pri:0, instance:testNGExamples.TestExample5@6e6f2380] depends on not successfully finished methods]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Throwable: Method TestExample5.method3()[pri:0, instance:testNGExamples.TestExample5@6e6f2380] depends on not successfully finished methods
+at org.testng.internal.Invoker.invokeTestMethods(Invoker.java:888)
+at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:125)
+at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:109)
+at org.testng.TestRunner.privateRun(TestRunner.java:648)
+at org.testng.TestRunner.run(TestRunner.java:505)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:455)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:450)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:415)
+at org.testng.SuiteRunner.run(SuiteRunner.java:364)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:84)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1208)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1137)
+at org.testng.TestNG.runSuites(TestNG.java:1049)
+at org.testng.TestNG.run(TestNG.java:1017)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:283)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:75)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:120)
+at org.apache.maven.surefire.booter.ForkedBooter.invokeProviderInSameClassLoader(ForkedBooter.java:384)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:345)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:126)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:418)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Throwable -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method3 -->
+      </class> <!-- testNGExamples.TestExample5 -->
+      <class name="testNGExamples.TestExample4">
+        <test-method signature="method1()[pri:0, instance:testNGExamples.TestExample4@6892b3b6]" started-at="2025-12-07T19:42:32Z" name="method1" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method1 -->
+        <test-method signature="method2()[pri:0, instance:testNGExamples.TestExample4@6892b3b6]" started-at="2025-12-07T19:42:39Z" name="method2" depends-on-groups="Smoke" finished-at="2025-12-07T19:42:39Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method2 -->
+        <test-method signature="method3()[pri:0, instance:testNGExamples.TestExample4@6892b3b6]" started-at="2025-12-07T19:42:39Z" name="method3" depends-on-groups="Smoke" finished-at="2025-12-07T19:42:39Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method3 -->
+      </class> <!-- testNGExamples.TestExample4 -->
+      <class name="testNGExamples.TestExample3">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testNGExamples.TestExample3@53fe15ff]" started-at="2025-12-07T19:42:32Z" name="setUp" finished-at="2025-12-07T19:42:35Z" duration-ms="2371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ncLogin()[pri:0, instance:testNGExamples.TestExample3@53fe15ff]" started-at="2025-12-07T19:42:35Z" name="ncLogin" finished-at="2025-12-07T19:42:39Z" duration-ms="4101" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ncLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testNGExamples.TestExample3@53fe15ff]" started-at="2025-12-07T19:42:39Z" name="tearDown" finished-at="2025-12-07T19:42:39Z" duration-ms="104" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testNGExamples.TestExample3 -->
+      <class name="testNGExamples.TestExample12">
+        <test-method signature="ncLogin2(java.lang.String, java.lang.String)[pri:0, instance:testNGExamples.TestExample12@6d4d66d2]" started-at="2025-12-07T19:42:29Z" name="ncLogin2" data-provider="NCLoginTestData" finished-at="2025-12-07T19:42:29Z" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin@yourstore.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ncLogin2 -->
+        <test-method signature="ncLogin2(java.lang.String, java.lang.String)[pri:0, instance:testNGExamples.TestExample12@6d4d66d2]" started-at="2025-12-07T19:42:29Z" name="ncLogin2" data-provider="NCLoginTestData" finished-at="2025-12-07T19:42:29Z" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test@yourstore.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ncLogin2 -->
+      </class> <!-- testNGExamples.TestExample12 -->
+      <class name="testNGExamples.TestExample2">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:29Z" name="beforeSuite" finished-at="2025-12-07T19:42:29Z" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:29Z" name="beforeTest" finished-at="2025-12-07T19:42:29Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="beforeClass" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method signature="testMethod1()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="testMethod1" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMethod1 -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="beforeMethod" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="afterMethod" finished-at="2025-12-07T19:42:32Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="beforeMethod" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="afterMethod" finished-at="2025-12-07T19:42:32Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="testMethod2()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="testMethod2" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMethod2 -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:32Z" name="afterClass" finished-at="2025-12-07T19:42:32Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:39Z" name="afterTest" finished-at="2025-12-07T19:42:39Z" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:testNGExamples.TestExample2@7526515b]" started-at="2025-12-07T19:42:39Z" name="afterSuite" finished-at="2025-12-07T19:42:39Z" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- testNGExamples.TestExample2 -->
+      <class name="testNGExamples.TestExample11">
+        <test-method signature="ncLogin2(java.lang.String, java.lang.String)[pri:0, instance:testNGExamples.TestExample11@54c5a2ff]" started-at="2025-12-07T19:42:29Z" name="ncLogin2" data-provider="NCLoginTestData" finished-at="2025-12-07T19:42:29Z" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[admin@yourstore.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ncLogin2 -->
+        <test-method signature="ncLogin2(java.lang.String, java.lang.String)[pri:0, instance:testNGExamples.TestExample11@54c5a2ff]" started-at="2025-12-07T19:42:29Z" name="ncLogin2" data-provider="NCLoginTestData" finished-at="2025-12-07T19:42:29Z" duration-ms="0" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test@yourstore.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ncLogin2 -->
+      </class> <!-- testNGExamples.TestExample11 -->
+    </test> <!-- NCTest -->
+  </suite> <!-- NCSuite -->
+</testng-results>

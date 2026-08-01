@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [NCSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="NCTest(failed)">
+    <classes>
+      <class name="testNGExamples.TestExample13">
+        <methods>
+          <include name="googleApp"/>
+          <include name="linkedIN"/>
+        </methods>
+      </class> <!-- testNGExamples.TestExample13 -->
+      <class name="testNGExamples.TestExample3">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="ncLogin"/>
+        </methods>
+      </class> <!-- testNGExamples.TestExample3 -->
+      <class name="testNGExamples.TestExample5">
+        <methods>
+          <include name="method1"/>
+          <include name="method2"/>
+          <include name="method3"/>
+        </methods>
+      </class> <!-- testNGExamples.TestExample5 -->
+      <class name="testNGExamples.TestExample8">
+        <methods>
+          <include name="method1"/>
+        </methods>
+      </class> <!-- testNGExamples.TestExample8 -->
+    </classes>
+  </test> <!-- NCTest(failed) -->
+</suite> <!-- Failed suite [NCSuite] -->

@@ -1,0 +1,16 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 23, Failures: 3, Errors: 0, Skipped: 3, Time elapsed: 11.034 s <<< FAILURE! - in TestSuite
+googleApp(testNGExamples.TestExample13)  Time elapsed: 0.005 s  <<< FAILURE!
+java.lang.AssertionError: null
+	at testNGExamples.TestExample13.googleApp(TestExample13.java:29)
+
+method1(testNGExamples.TestExample5)  Time elapsed: 0 s  <<< FAILURE!
+java.lang.AssertionError: null
+	at testNGExamples.TestExample5.method1(TestExample5.java:10)
+
+method1(testNGExamples.TestExample8)  Time elapsed: 0.001 s  <<< FAILURE!
+java.lang.AssertionError: Both are not same expected [false] but found [true]
+	at testNGExamples.TestExample8.method1(TestExample8.java:21)
+
